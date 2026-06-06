@@ -1,0 +1,38 @@
+name: news_app_clean_arch
+description: News App with Clean Architecture + MVVM
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # State Management
+  provider: ^6.1.1
+  # HTTP
+  http: ^1.1.0
+  # DI
+  get_it: ^7.6.4
+  # Local Storage
+  shared_preferences: ^2.2.2
+  # Equatable
+  equatable: ^2.0.5
+  # Cached Network Image
+  cached_network_image: ^3.3.0
+  # Intl
+  intl: ^0.19.0
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  mockito: ^5.4.4
+  build_runner: ^2.4.7
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
